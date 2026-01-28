@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<button onclick="ascending()">UP</button>
+<button onclick="descending()">DOWN</button>
+<p id="hacker"></p>
+<script>
+var numbers = [25, 150, 56, 29, 15, 30];
+function myFunction(numbers) {
+    return numbers * 10;
+}
+function ascending() {
+    numbers.sort(function(a, b) {
+        return a - b;
+    });
+    document.getElementById("hacker").innerHTML = numbers;
+}
+function descending() {
+    numbers.sort(function(a, b) {
+        return b - a;
+    });
+    document.getElementById("hacker").innerHTML = numbers;
+}
+</script>
+</body>
+</html>
